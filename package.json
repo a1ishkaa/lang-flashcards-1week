@@ -1,0 +1,14 @@
+{
+  "name": "flashcards-server",
+  "version": "1.0.0",
+  "description": "Language Flashcards: a Node.js server built with built-in modules only",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "keywords": [],
+  "license": "ISC",
+  "author": ""
+}

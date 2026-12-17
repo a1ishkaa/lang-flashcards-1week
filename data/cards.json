@@ -1,0 +1,122 @@
+[
+  {
+    "id": "c001",
+    "word": "apple",
+    "translation": "яблоко",
+    "language": "English",
+    "level": "A1",
+    "learned": true,
+    "timesReviewed": 12,
+    "example": "I eat an apple every day."
+  },
+  {
+    "id": "c002",
+    "word": "knowledge",
+    "translation": "знание",
+    "language": "English",
+    "level": "B1",
+    "learned": false,
+    "timesReviewed": 4,
+    "example": "Knowledge is power."
+  },
+  {
+    "id": "c003",
+    "word": "deadline",
+    "translation": "крайний срок",
+    "language": "English",
+    "level": "B2",
+    "learned": false,
+    "timesReviewed": 6,
+    "example": "The deadline for the project is Friday."
+  },
+  {
+    "id": "c004",
+    "word": "reliable",
+    "translation": "надёжный",
+    "language": "English",
+    "level": "B2",
+    "learned": true,
+    "timesReviewed": 9,
+    "example": "He is a reliable colleague."
+  },
+  {
+    "id": "c005",
+    "word": "although",
+    "translation": "хотя",
+    "language": "English",
+    "level": "B1",
+    "learned": true,
+    "timesReviewed": 8,
+    "example": "Although it was raining, we went for a walk."
+  },
+  {
+    "id": "c006",
+    "word": "ubiquitous",
+    "translation": "вездесущий",
+    "language": "English",
+    "level": "C1",
+    "learned": false,
+    "timesReviewed": 1,
+    "example": "Smartphones have become ubiquitous."
+  },
+  {
+    "id": "c007",
+    "word": "die Bibliothek",
+    "translation": "библиотека",
+    "language": "German",
+    "level": "A2",
+    "learned": true,
+    "timesReviewed": 7,
+    "example": "Die Bibliothek ist heute geöffnet."
+  },
+  {
+    "id": "c008",
+    "word": "Entschuldigung",
+    "translation": "извините",
+    "language": "German",
+    "level": "A1",
+    "learned": true,
+    "timesReviewed": 15,
+    "example": "Entschuldigung, wo ist der Bahnhof?"
+  },
+  {
+    "id": "c009",
+    "word": "gracias",
+    "translation": "спасибо",
+    "language": "Spanish",
+    "level": "A1",
+    "learned": true,
+    "timesReviewed": 20,
+    "example": "Muchas gracias por tu ayuda."
+  },
+  {
+    "id": "c010",
+    "word": "aprender",
+    "translation": "учиться",
+    "language": "Spanish",
+    "level": "A2",
+    "learned": false,
+    "timesReviewed": 3,
+    "example": "Quiero aprender a programar."
+  },
+  {
+    "id": "a96f19db-777a-40e3-82a3-2fe5e7af9d74",
+    "word": "Beautiful",
+    "translation": "Красивый",
+    "language": "English",
+    "level": "A2",
+    "learned": false,
+    "timesReviewed": 0,
+    "example": "This is a beautiful day."
+  },
+  {
+    "id": "396716c7-c369-42ac-bf4c-40b3b8cad0f9",
+    "word": "Wonderful",
+    "translation": "Замечательный",
+    "language": "English",
+    "level": "B1",
+    "learned": false,
+    "timesReviewed": 0,
+    "example": "This is a wonderful day."
+  }
+]

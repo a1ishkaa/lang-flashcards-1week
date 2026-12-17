@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Language Flashcards</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <h1>Language Flashcards</h1>
+      <p>Learn foreign words with flashcards grouped by level.</p>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="panel">
+      <h2>Add a new card</h2>
+      <form id="card-form" novalidate>
+        <div class="form-grid">
+          <label>
+            Word
+            <input type="text" id="word" name="word" placeholder="e.g. resilient">
+          </label>
+          <label>
+            Translation
+            <input type="text" id="translation" name="translation" placeholder="e.g. устойчивый">
+          </label>
+          <label>
+            Language
+            <input type="text" id="language" name="language" value="English" list="language-options">
+            <datalist id="language-options"></datalist>
+          </label>
+          <label>
+            Level
+            <select id="level" name="level">
+              <option value="A1">A1</option>
+              <option value="A2">A2</option>
+              <option value="B1">B1</option>
+              <option value="B2">B2</option>
+              <option value="C1">C1</option>
+              <option value="C2">C2</option>
+            </select>
+          </label>
+          <label>
+            Times reviewed
+            <input type="number" id="timesReviewed" name="timesReviewed" value="0">
+          </label>
+          <label class="checkbox">
+            <input type="checkbox" id="learned" name="learned">
+            Already learned
+          </label>
+          <label class="wide">
+            Example sentence
+            <input type="text" id="example" name="example" placeholder="Use the word in a sentence">
+          </label>
+        </div>
+        <div class="form-actions">
+          <button type="submit">Add card</button>
+          <p id="form-message" class="message" role="alert" hidden></p>
+        </div>
+      </form>
+    </section>
+
+    <section class="panel">
+      <div class="toolbar">
+        <h2>Your cards</h2>
+        <label class="filter">
+          Filter by language
+          <select id="language-filter">
+            <option value="">All languages</option>
+          </select>
+        </label>
+      </div>
+      <p id="status" class="status" aria-live="polite"></p>
+      <div id="cards" class="cards"></div>
+    </section>
+  </main>
+
+  <script src="/app.js"></script>
+</body>
+</html>
