@@ -2,8 +2,8 @@
 
 ## Student Information
 
-Name: Alisher Eskermes  
-Group: [YOUR GROUP]  
+Name: Alisher Yeskermes  
+Group: IT-2501  
 Project idea: Language Flashcards (WT2 Project Ideas, no. 20)
 
 ## How to Run
